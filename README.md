@@ -6,12 +6,12 @@
 [![Docker](https://img.shields.io/badge/Docker-ready-blue)]()
 
 > **CSE 816 — Software Production Engineering**  
-> M.Tech (CSE), Term I, 2026-27 | Faculty: Prof. B. Thangaraju  
+> IMTech (CSE), Term I, 2026-27 
 > End-to-End CI/CD Pipeline for a Calculator REST API
 
 ---
 
-## 📐 Architecture
+## Architecture
 
 ```
 GitHub Push
@@ -37,7 +37,7 @@ Jenkins Pipeline (Jenkinsfile)
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Java 8+
@@ -254,7 +254,7 @@ docker run -p 8080:8080 sreenivas20067/calculator-api:latest
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 - **Course:** CSE 816 — Software Production Engineering
 - **Stack:** Java 8 · Spring Boot 2.7.18 · Maven · Jenkins · Docker · Docker Compose · Nginx
