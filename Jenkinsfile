@@ -40,6 +40,10 @@ pipeline {
         // Don't run the same pipeline concurrently (prevents deploy conflicts)
         disableConcurrentBuilds()
     }
+    // ── Automated Triggers ────────────────────────────────────────────────────
+    triggers {
+        pollSCM('* * * * *')
+    }
 
     // ─────────────────────────────────────────────────────────────────────────
     // STAGES
